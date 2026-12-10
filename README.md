@@ -12,3 +12,7 @@ Day 1:
 Ive completed a course in Digital Systems and Microcontrollers at Høyskolen i Østfold (https://www.hiof.no/studier/emner/iio/itk/2026/host/itd13019.html), where I was taught how to use an Arduino offline, where I only published the sensor data to the Arduino IDE or a display connected directly to the Arduino.
 My first course of action is to find a suitable sensor for my arduino, something where I can measure (light, temperature, something). I need to connect this to my Arduino, make sure I understand how it works, and publish it locally first.
 Step two is connecting my Arduino to wifi (Ive never done this so far), and from there, find out how to publish this data to a suitable place, where its through network traffic. 
+
+I found a DHT11 sensor, that can read temperature and humidity. I added a script that reads those two measurements, and prints to serial monitor.
+The script I created was from an example script in the library, but I took out the fluff I didnt need like measurements in farenheit, and perceived temperature.
+
